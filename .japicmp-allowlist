@@ -1,4 +1,4 @@
-# Public API compatibility baseline: 0.29.0 (the last published release; the next release is checked
+# Public API compatibility baseline: 0.30.0 (the last published release; the next release is checked
 # against it). Add exclusions here only for intentional removals, with a comment explaining each.
 # After a release is published: raise the baseline in .github/workflows/api-compatibility.yml to that
 # version and delete the exclusions below, which then describe changes the baseline already contains.
