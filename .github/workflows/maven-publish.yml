@@ -53,7 +53,7 @@ jobs:
           ./gradlew :kit:publishAndReleaseToMavenCentral :excel-kit-spring:publishAndReleaseToMavenCentral --no-daemon
 
       - name: Verify Maven Central visibility
-        timeout-minutes: 65
+        timeout-minutes: 125
         run: |
           scripts/verify-maven-central.sh "${GITHUB_REF_NAME#v}"
           scripts/verify-maven-central.sh "${GITHUB_REF_NAME#v}" --artifact-id excel-kit-spring

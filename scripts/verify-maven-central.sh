@@ -6,7 +6,7 @@ usage() {
 }
 
 version="${1:-}"
-attempts=60
+attempts=120
 sleep_seconds=30
 artifact_id="excel-kit"
 
