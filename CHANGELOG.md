@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- The default tested POI version is 6.0.1 (was 6.0.0); the same compiled library is still tested against POI 5.2.5 and 5.5.1. The library code has not changed for it, so 0.30.0 can be used with POI 6.0.1 as well: set the `poi-ooxml` version in the application.
+
 ## [0.30.0] - 2026-11-26
 
 ### Added
