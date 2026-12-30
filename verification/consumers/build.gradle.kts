@@ -26,7 +26,7 @@ subprojects {
         add("implementation", "io.github.dornol:${if (name == "spring") "excel-kit-spring" else "excel-kit"}:$kitVersion")
         add("implementation", "org.slf4j:slf4j-api:2.0.20")
         when (name) {
-            "excel", "spring" -> add("implementation", "org.apache.poi:poi-ooxml:6.0.0")
+            "excel", "spring" -> add("implementation", "org.apache.poi:poi-ooxml:6.0.1")
             "csv", "validation" -> add("implementation", "com.opencsv:opencsv:5.12.0")
         }
         if (name == "validation") {

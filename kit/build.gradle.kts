@@ -74,7 +74,7 @@ tasks.withType<Test>().matching { it.name != "benchmark" }.configureEach {
 
 // Exercise the published artifact with each supported POI runtime, without
 // recompiling the library for that runtime's callback interface.
-val poiRuntimeTests = listOf("5.2.5", "5.5.1", "6.0.0").map { poiVersion ->
+val poiRuntimeTests = listOf("5.2.5", "5.5.1", "6.0.1").map { poiVersion ->
     val suffix = poiVersion.replace(".", "_")
     val runtime = configurations.create("poiRuntime$suffix") {
         isCanBeConsumed = false
